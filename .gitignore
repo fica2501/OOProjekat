@@ -1,0 +1,14 @@
+.vs/
+x64/
+Debug/
+Release/
+bin/
+obj/
+*.user
+*.suo
+*.log
+# Zip files
+*.zip
+
+# Test and output files
+*.txt
